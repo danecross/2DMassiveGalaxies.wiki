@@ -6,3 +6,15 @@ We took the DECaLs and HSC catalogs and compared their brightnesses, noting the 
 
 ***
 
+# Examining Outliers
+
+Following are a few examples of the outliers we're examining:
+
+![Two Galaxies](https://github.com/danecross/2DMassiveGalaxies/blob/master/sigma_outliers/42032684557429810_compare.jpg)
+
+This example shows that there are, in fact, two galaxies in close proximity to each other. Tractor has difficulty separating these two galaxies, and we need to account for this.
+
+
+![edge](https://github.com/danecross/2DMassiveGalaxies/blob/master/sigma_outliers/43123546121065752_compare.jpg)
+
+This is an example of a galaxy on the edge of the DECaLs observation, which is the reason for the difference between the results. 
