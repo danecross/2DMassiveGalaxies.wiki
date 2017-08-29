@@ -18,3 +18,9 @@ This example shows that there are, in fact, two galaxies in close proximity to e
 ![edge](https://github.com/danecross/2DMassiveGalaxies/blob/master/sigma_outliers/43123546121065752_compare.jpg)
 
 This is an example of a galaxy on the edge of the DECaLs observation, which is the reason for the difference between the results. 
+
+
+***
+# Working with Tractor
+
+The images we feed into tractor must be in a certain format, ie just the galaxy. 
