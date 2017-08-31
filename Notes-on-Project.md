@@ -18,4 +18,7 @@ This directory has the "tractor_prep" python notebook, which preps objects to ru
 ### "_catalog_comparison.ipynb"
 This is the code that creates the graph comparing the two catalogs, aka **final_graph.png**
 
+### ".gitignore"
+.gitignore is a handy tool provided by github that lets you exclude files that you don't want on your repo, whether it be because the file is too large, you have personal notes that don't need to be published, etc. You can see that I excluded catalogs, a few fits files that are accessible through dropbox, and a few personal notes. 
 
+You can learn more about .gitignore files though the documentation [here](https://git-scm.com/docs/gitignore)
