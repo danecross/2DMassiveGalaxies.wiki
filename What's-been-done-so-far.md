@@ -23,4 +23,4 @@ This is an example of a galaxy on the edge of the DECaLs observation, which is t
 ***
 # Working with Tractor
 
-The images we feed into tractor must be in a certain format, ie just the galaxy. 
+Tractor needs a few different files in order to work properly. Namely, the image data itself, the  significance data, images of ellipses around the objects in the image data, graph identifying point sources, and fits table cataloging all of the objects in the image. 
