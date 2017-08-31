@@ -21,3 +21,4 @@ This is the code that creates the graph comparing the two catalogs, aka **final_
 ### "decals_dr3_g09_short.fits"
 The DECaLs catalog. The HSC catalog is too large to fit, but you can download it from dropbox. 
 
+
