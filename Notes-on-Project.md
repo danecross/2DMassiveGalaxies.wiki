@@ -18,7 +18,4 @@ This directory has the "tractor_prep" python notebook, which preps objects to ru
 ### "_catalog_comparison.ipynb"
 This is the code that creates the graph comparing the two catalogs, aka **final_graph.png**
 
-### "decals_dr3_g09_short.fits"
-The DECaLs catalog. The HSC catalog is too large to fit, but you can download it from dropbox. 
-
 
