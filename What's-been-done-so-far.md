@@ -23,4 +23,7 @@ This is an example of a galaxy on the edge of the DECaLs observation, which is t
 ***
 # Working with Tractor
 
-Tractor needs a few different files in order to work properly. Namely, the image data itself, the  significance data, images of ellipses around the objects in the image data, graph identifying point sources, and fits table cataloging all of the objects in the image. 
+#### Prep
+Tractor needs a few different files in order to work properly. Namely, the image data itself, the  significance data, images of ellipses around the objects in the image data, graph identifying point sources, and fits table cataloging all of the objects in the image, among others. The notebook "example_840" is a well commented example of how to get the files needed. In order to prepare more than one galaxy at a time, I made the "tractor_prep" notebook. The first two kernels explain the input/output specifications. 
+
+#### Using tractor
