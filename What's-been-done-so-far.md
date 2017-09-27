@@ -33,3 +33,11 @@ The "tractor_comparison" notebook runs three models on each galaxy: De Vaucouleu
 
 Here is an example of one of these outputs: 
 
+##### composite
+![207 composite](https://github.com/danecross/2DMassiveGalaxies/blob/master/tractor/207_tractor/207_comp.png)
+
+##### exponential
+![207 exponential](https://github.com/danecross/2DMassiveGalaxies/blob/master/tractor/207_tractor/207_exp.png)
+
+##### De Vac
+![207 devac](https://github.com/danecross/2DMassiveGalaxies/blob/master/tractor/207_tractor/207_dev.png)
