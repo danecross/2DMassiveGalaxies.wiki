@@ -9,7 +9,7 @@ This directory also includes the jupyter notebook I used to make the images, and
 This directory has images comparing the DECaLs and tractor images, the rightmost image representing the differences between them. This directory also has Dr. Song's code that puts together these images. 
 
 ### "tractor"
-This directory has the "tractor_prep" python notebook, which preps objects to run through tractor. An example of how this code works can be seen under "example_840," which is basically a better commented version of "tractor_prep" without dealing with the file IO. 
+This directory has the "tractor_prep" and "tractor_comparison" python notebook. "Tractor_prep" preps objects to run through tractor. An example of how this code works can be seen under "example_840," which is basically a better commented version of "tractor_prep" without dealing with the file IO. "Tractor_comparison," as of right now, creates optimized models of the galaxy images using tractor. In the future, it can possibly create a graph which shows how well tractor fits these galaxies.
 
 "hsc_images" is the directory where all of the images are stored. There is info about how to organize the files in the "tractor_prep" header. 
 
